@@ -7,6 +7,7 @@ YIS was developed using the following Python libraries:
 * `tkinter`: provides a standard GUI toolkit for Python.
 * `pytube`: allows you to easily download YouTube videos.
 * `fast_youtube_search`: provides a fast and simple way to search for YouTube videos.
+* `customtkinter`: Makes the UI cool! 😎
 
 ## Features
 
