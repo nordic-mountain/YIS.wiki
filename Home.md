@@ -15,3 +15,7 @@ YIS was developed using the following Python libraries:
 * Download and play videos locally.
 
 ## Installation
+
+To use YIS, you need to have Python 3 installed on your system. You can download Python from the [official website](https://www.python.org/downloads/).
+You also need to install the required Python libraries. You can install them using the following command:
+`pip install pytube fast_youtube_search`
